@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Shristi Sharma 👋
 
-<!--
-**shristisharma-analyst/shristisharma-analyst** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Analyst** | BSc (Biology) | Healthcare & Business Analytics
 
-Here are some ideas to get you started:
+I turn raw data into clear insights using SQL, Python, Power BI and Excel. My biology background helps me understand healthcare data, and I'm also open to general data analyst roles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- **SQL:** Joins, Aggregations, Subqueries
+- **Python:** Pandas, NumPy, Matplotlib, Data Cleaning, EDA
+- **Power BI:** DAX, Data Modelling, Interactive Dashboards
+- **Excel:** Formulas, Pivot Tables, Dashboards
+
+## 📊 Featured Projects
+- 🏥 **Hospital Emergency Room Analysis** (Power BI) - coming soon
+- 🛡️ **Insurance Claim Analysis** (Power BI) - coming soon
+- 🩺 **Diabetes Risk Analysis** (Python + Power BI) - in progress
+
+## 🎯 Currently
+- Building healthcare analytics projects
+- Practising SQL and Python daily
+- Looking for Data Analyst / MIS / Reporting roles
+
+## 📫 Connect with me
+- LinkedIn: [Shristi Sharma](https://www.linkedin.com/in/shristi-sharma-220698243)
+- Email: shristisharma0177@gmail.com
